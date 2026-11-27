@@ -1,0 +1,9 @@
+<div>
+  <label for="name">Name : </label>
+  <input type="text" [(ngModel)]="form.name">
+</div>
+<div>
+  <label for="price">Price : </label>
+  <input type="number" step="0.01" [(ngModel)]="form.price">
+</div>
+<button (click)="submit()">Ajouter</button>

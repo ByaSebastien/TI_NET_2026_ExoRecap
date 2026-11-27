@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "email": "user@example.com",
+      "password": "$2a$10$HK3AJ5VudA8YBeXKIE.tiubiP425wlN.ce0d.ObJQnN3TNZeSxBf.",
+      "id": 1
+    }
+  ],
+  "product": [
+    {
+      "id": 1,
+      "name": "Product 1",
+      "price": 19.99
+    },
+    {
+      "name": "Product 2",
+      "price": 12.99,
+      "id": 2
+    },
+    {
+      "name": "Test",
+      "price": 12.99,
+      "id": 3
+    },
+    {
+      "name": "DMC",
+      "price": 99.99,
+      "id": 4
+    }
+  ]
+}
