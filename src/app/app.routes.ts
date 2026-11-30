@@ -27,4 +27,11 @@ export const routes: Routes = [
         (m) => m.ProductDetailsPage,
       ),
   },
+  {
+    path: 'contact',
+    loadComponent: () =>
+      import('./pages/contact.page/contact.page').then(
+        (m) => m.ContactPage,
+      ),
+  },
 ];

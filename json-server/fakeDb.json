@@ -29,5 +29,26 @@
       "imageUrl": "https://gaming-cdn.com/images/products/2670/616x353/devil-may-cry-5-vergil-pc-jeu-steam-europe-cover.jpg?v=1716993853",
       "id": 4
     }
+  ],
+  "contact": [
+    {
+      "contact": {
+        "firstname": "Seb",
+        "lastname": "Bya",
+        "email": "s.bya@test.be",
+        "meetingType": "Colab",
+        "description": "Ok",
+        "availabilities": [
+          "2027-02-11"
+        ],
+        "atHome": true
+      },
+      "address": {
+        "street": "Rue cerisier 18",
+        "city": "QQpart",
+        "zipCode": "2323"
+      },
+      "id": 1
+    }
   ]
 }

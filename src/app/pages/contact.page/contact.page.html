@@ -1,0 +1,63 @@
+<form [formGroup]="globalForm" (ngSubmit)="submit()">
+  <fieldset [formGroup]="contactForm">
+    <div>
+      <label for="firstname">Firstname :</label>
+      <input id="firstname" type="text" formControlName="firstname">
+    </div>
+    <div>
+      <label for="lastname">Lastname :</label>
+      <input id="lastname" type="text" formControlName="lastname">
+    </div>
+    <div>
+      <label for="email">Email :</label>
+      <input id="email" type="email" formControlName="email">
+    </div>
+    <div>
+      <label for="meetingType">MeetingType :</label>
+      <select id="meetingType" formControlName="meetingType">
+        @for (m of MeetingType | keyvalue; track m) {
+          <option [value]="m.value">{{ m.key }}</option>
+        }
+      </select>
+    </div>
+    <div>
+      <label for="description">Description : </label>
+      <textarea id="description" rows="10" formControlName="description"></textarea>
+    </div>
+    <label>Availabilities : </label>
+    @if (availabilities.length < 5) {
+      <button (click)="addAvailability()" type="button">➕</button>
+    }
+    <div class="availabilities" [formArray]="availabilities">
+      @for (availibility of availabilities.controls; track availibility) {
+        <div>
+          <input type="date" [formControlName]="$index">
+          @if (availabilities.length > 1) {
+            <button (click)="removeAvailability($index)" type="button">➖</button>
+          }
+        </div>
+      }
+    </div>
+    <div>
+      <label for="atHome">At home ? </label>
+      <input id="atHome" type="checkbox" formControlName="atHome">
+    </div>
+  </fieldset>
+  @if (addressForm.enabled) {
+    <fieldset [formGroup]="addressForm">
+      <div>
+        <label for="street">Street : </label>
+        <input id="street" type="text" formControlName="street">
+      </div>
+      <div>
+        <label for="city">City : </label>
+        <input id="city" type="text" formControlName="city">
+      </div>
+      <div>
+        <label for="zipCode">Zip code : </label>
+        <input id="zipCode" type="text" formControlName="zipCode">
+      </div>
+    </fieldset>
+  }
+  <button type="submit">Contact</button>
+</form>
