@@ -1,1 +1,33 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease-in-out;
+}
+
+a:hover {
+  transform: scale(1.1);
+}
+
+button {
+  border: none;
+  border-radius: 3px;
+  outline: none;
+  cursor: pointer;
+  background-color: darkcyan;
+  color: white;
+  padding: 0.5rem 1rem;
+  transition: transform 0.3s ease-in-out;
+  width: fit-content;
+}
+
+
+button:hover {
+  transform: scale(1.1);
+}

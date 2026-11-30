@@ -1,0 +1,23 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+
+  .product {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    width: 50%;
+    text-align: center;
+
+  }
+
+  .buttons {
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+  }
+}

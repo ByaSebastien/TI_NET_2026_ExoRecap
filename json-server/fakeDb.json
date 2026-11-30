@@ -1,30 +1,32 @@
 {
-  "users": [
-    {
-      "email": "user@example.com",
-      "password": "$2a$10$HK3AJ5VudA8YBeXKIE.tiubiP425wlN.ce0d.ObJQnN3TNZeSxBf.",
-      "id": 1
-    }
-  ],
+  "users": [],
   "product": [
     {
       "id": 1,
-      "name": "Product 1",
-      "price": 19.99
+      "name": "GTA VI",
+      "price": 71.99,
+      "description": "Grand Theft Auto VI (GTA VI) est le huitième opus principal de la série, la suite tant attendue après GTA V, sorti en 2013. Il est également le seizième jeu de la série globale, célébrant le crime pour lequel le jeu est nommé !",
+      "imageUrl": "https://gaming-cdn.com/images/products/15506/616x353/grand-theft-auto-vi-playstation-5-playstation-store-cover.jpg?v=1794933052"
     },
     {
-      "name": "Product 2",
-      "price": 12.99,
-      "id": 2
+      "id": 2,
+      "name": "Enshrouded",
+      "price": 35.79,
+      "description": "Vous vous réveillez en tant que dernier espoir d'un royaume déchu. Façonnez votre héros grâce à un arbre de compétences très complet : guerrier blindé, ranger redoutable, mage de combat dévastateur… ou combinez ces éléments pour créer un style de jeu qui vous est propre.",
+      "imageUrl": "https://gaming-cdn.com/images/products/14129/616x353/enshrouded-pc-steam-cover.jpg?v=1795089027"
     },
     {
-      "name": "Test",
-      "price": 12.99,
-      "id": 3
+      "id": 3,
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "price": 54.29,
+      "description": "Découvrez une histoire intemporelle dans The Legend of Zelda: Ocarina of Time sur Nintendo Switch 2. Cette quête classique, repensée pour une nouvelle génération, présente des graphismes réimaginés, une bande-son réenregistrée ainsi qu'un gameplay modernisé.",
+      "imageUrl": "https://gaming-cdn.com/images/products/22210/616x353/the-legend-of-zelda-ocarina-of-time-switch-2-nintendo-eshop-cover.jpg?v=1790857913"
     },
     {
-      "name": "DMC",
-      "price": 99.99,
+      "name": "DMC 5",
+      "price": 39.99,
+      "description": "Meilleur jeux du monde",
+      "imageUrl": "https://gaming-cdn.com/images/products/2670/616x353/devil-may-cry-5-vergil-pc-jeu-steam-europe-cover.jpg?v=1716993853",
       "id": 4
     }
   ]

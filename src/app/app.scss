@@ -1,0 +1,27 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  header {
+    background-color: darkcyan;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+
+    h1{
+      cursor: pointer;
+    }
+  }
+
+  main {
+    padding: 2rem;
+    flex: 1;
+  }
+
+  footer {
+    background-color: darkgrey;
+    text-align: center;
+    padding: 1rem;
+  }
+}
