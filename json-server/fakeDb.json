@@ -1,5 +1,11 @@
 {
-  "users": [],
+  "users": [
+    {
+      "email": "seb@test.be",
+      "password": "$2a$10$SHwgBnkWbCWJEdPxJRhJfeGGVEHM0o7swbZXdfos5BLImlQhDrkde",
+      "id": 1
+    }
+  ],
   "product": [
     {
       "id": 1,

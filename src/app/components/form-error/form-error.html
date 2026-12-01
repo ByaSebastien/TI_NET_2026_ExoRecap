@@ -1,0 +1,23 @@
+@if (state().errors && state().touched) {
+  @if (state().errors!['required']) {
+    <span class="error">Required field</span>
+  }
+  @if (state().errors!['minlength']) {
+    <span class="error">Minimum {{ state().errors!['minlength'].requiredLength }} élements</span>
+  }
+  @if (state().errors!['maxlength']) {
+    <span class="error">Maximum {{ state().errors!['maxlength'].requiredLength }} élements</span>
+  }
+  @if (state().errors!['min']) {
+    <span class="error">Minimum {{ state().errors!['min'].min }}</span>
+  }
+  @if (state().errors!['max']) {
+    <span class="error">Maximum {{ state().errors!['max'].max }}</span>
+  }
+  @if (state().errors!['email']) {
+    <span class="error">Email non valid</span>
+  }
+  @if (state().errors!['afterOneWeek']) {
+    <span class="error">Date must be in one week minimun</span>
+  }
+}

@@ -3,14 +3,17 @@
     <div>
       <label for="firstname">Firstname :</label>
       <input id="firstname" type="text" formControlName="firstname">
+      <app-form-error [control]="contactForm.controls.firstname"/>
     </div>
     <div>
       <label for="lastname">Lastname :</label>
       <input id="lastname" type="text" formControlName="lastname">
+      <app-form-error [control]="contactForm.controls.lastname"/>
     </div>
     <div>
       <label for="email">Email :</label>
       <input id="email" type="email" formControlName="email">
+      <app-form-error [control]="contactForm.controls.email"/>
     </div>
     <div>
       <label for="meetingType">MeetingType :</label>
@@ -19,10 +22,12 @@
           <option [value]="m.value">{{ m.key }}</option>
         }
       </select>
+      <app-form-error [control]="contactForm.controls.meetingType"/>
     </div>
     <div>
       <label for="description">Description : </label>
       <textarea id="description" rows="10" formControlName="description"></textarea>
+      <app-form-error [control]="contactForm.controls.description"/>
     </div>
     <label>Availabilities : </label>
     @if (availabilities.length < 5) {
@@ -35,12 +40,14 @@
           @if (availabilities.length > 1) {
             <button (click)="removeAvailability($index)" type="button">➖</button>
           }
+          <app-form-error [control]="availabilities.controls[$index]"/>
         </div>
       }
     </div>
     <div>
       <label for="atHome">At home ? </label>
       <input id="atHome" type="checkbox" formControlName="atHome">
+      <app-form-error [control]="contactForm.controls.atHome"/>
     </div>
   </fieldset>
   @if (addressForm.enabled) {
@@ -48,14 +55,17 @@
       <div>
         <label for="street">Street : </label>
         <input id="street" type="text" formControlName="street">
+        <app-form-error [control]="addressForm.controls.street"/>
       </div>
       <div>
         <label for="city">City : </label>
         <input id="city" type="text" formControlName="city">
+        <app-form-error [control]="addressForm.controls.city"/>
       </div>
       <div>
         <label for="zipCode">Zip code : </label>
         <input id="zipCode" type="text" formControlName="zipCode">
+        <app-form-error [control]="addressForm.controls.zipCode"/>
       </div>
     </fieldset>
   }

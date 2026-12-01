@@ -1,0 +1,13 @@
+<form novalidate (submit)="onSubmit($event)">
+  <label>
+    Email
+    <input type="email" [formField]="registerForm.email" />
+  </label>
+  <app-form-signal-error [field]="registerForm.email()"/>
+  <label>
+    Mot de passe
+    <input type="password" [formField]="registerForm.password" />
+  </label>
+  <app-form-signal-error [field]="registerForm.password()"/>
+  <button type="submit">Créer le compte</button>
+</form>

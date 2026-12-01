@@ -5,9 +5,10 @@ import { Router } from '@angular/router';
 import { MeetingType } from '../../models/contact.model';
 import { KeyValuePipe } from '@angular/common';
 import { CustomValidators } from '../../validators/custom-validators';
+import { FormError } from '../../components/form-error/form-error';
 
 @Component({
-  imports: [ReactiveFormsModule, KeyValuePipe],
+  imports: [ReactiveFormsModule, KeyValuePipe, FormError],
   styleUrl: './contact.page.scss',
   templateUrl: './contact.page.html',
 })
@@ -76,6 +77,9 @@ export class ContactPage {
   }
 
   submit() {
+
+    this.globalForm.markAllAsTouched();
+
     if (this.globalForm.invalid) {
       return;
     }
