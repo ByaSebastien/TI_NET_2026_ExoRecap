@@ -1,0 +1,16 @@
+<form novalidate (submit)="onSubmit($event)">
+  <div>
+    <label for="email">Email : </label>
+    <input id="email" type="email" [formField]="loginForm.email" />
+  </div>
+  <div>
+    <app-form-signal-error [field]="loginForm.email()" />
+    <label for="password">Password : </label>
+    <input id="password" type="password" [formField]="loginForm.password" />
+    <app-form-signal-error [field]="loginForm.password()" />
+  </div>
+  <div class="buttons">
+    <a routerLink="/register">Not register yet ?</a>
+    <button type="submit">Login</button>
+  </div>
+</form>

@@ -1,5 +1,6 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
+import { UserService } from './services/user.service';
 
 @Component({
   imports: [RouterOutlet, RouterLink],
@@ -8,5 +9,12 @@ import { RouterLink, RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('TI_NET_2026_ExoRecap');
+
+  private readonly _userService = inject(UserService);
+
+  currentUser = this._userService.currentUser;
+
+  protected logout() {
+    this._userService.logout();
+  }
 }

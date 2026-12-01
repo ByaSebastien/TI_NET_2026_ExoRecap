@@ -1,0 +1,15 @@
+.availabilities {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+
+  button {
+    margin-left: auto;
+  }
+}
+
+#atHome {
+  width: fit-content;
+  margin-right: auto;
+}

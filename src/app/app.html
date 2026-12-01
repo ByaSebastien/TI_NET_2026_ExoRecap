@@ -1,5 +1,11 @@
 <header>
   <h1 routerLink="/">Exo récap</h1>
+  @if(!currentUser()) {
+    <a routerLink="register">Register</a>
+    <a routerLink="login">Login</a>
+  } @else {
+    <button (click)="logout()">Logout</button>
+  }
 </header>
 <main>
   <router-outlet></router-outlet>

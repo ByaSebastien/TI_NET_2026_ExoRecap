@@ -34,6 +34,13 @@
       "description": "Meilleur jeux du monde",
       "imageUrl": "https://gaming-cdn.com/images/products/2670/616x353/devil-may-cry-5-vergil-pc-jeu-steam-europe-cover.jpg?v=1716993853",
       "id": 4
+    },
+    {
+      "name": "The Blood of Dawnwalker",
+      "price": 39.99,
+      "description": "L'Europe du XIVe siècle. Dans une contrée dévastée par des conflits sanglants, la Mort noire vient chercher les survivants. Un moment de faiblesse... Il ne leur en fallait pas plus. Les vampires émergent des ombres pour s'emparer de ce qui leur a éludé des siècles durant : la liberté et le pouvoir qui en découle. D'autres créatures de la nuit leur emboîtent le pas. Les légendes deviennent réalité et changent le cours de l'Histoire.\n\nVous incarnez Coen, un jeune homme changé en Vespéral : ni tout à fait humain ni tout à fait vampire, entre le monde du jour et le royaume de la nuit. Défendez votre humanité ou drapez-vous dans vos pouvoirs maudits pour sauver votre famille. Quel que soit votre choix, la question demeure : êtes-vous prêt à payer de votre âme le salut de vos proches ?",
+      "imageUrl": "https://gaming-cdn.com/images/products/15628/616x353/the-blood-of-dawnwalker-pc-steam-cover.jpg?v=1788413697",
+      "id": 5
     }
   ],
   "contact": [

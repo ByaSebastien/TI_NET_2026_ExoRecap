@@ -9,9 +9,12 @@ export const routes: Routes = [
   {
     path: 'register',
     loadComponent: () =>
-      import('./pages/register.page/register.page').then(
-        m => m.RegisterPage,
-      )
+      import('./pages/register.page/register.page').then((m) => m.RegisterPage),
+  },
+  {
+    path: 'login',
+    loadComponent: () =>
+      import('./pages/login.page/login.page').then((m) => m.LoginPage),
   },
   {
     path: 'product',
@@ -37,8 +40,6 @@ export const routes: Routes = [
   {
     path: 'contact',
     loadComponent: () =>
-      import('./pages/contact.page/contact.page').then(
-        (m) => m.ContactPage,
-      ),
+      import('./pages/contact.page/contact.page').then((m) => m.ContactPage),
   },
 ];

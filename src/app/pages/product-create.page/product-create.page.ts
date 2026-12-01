@@ -17,11 +17,14 @@ export class ProductCreatePage {
   productForm = this._fb.group({
     name: [null, [Validators.required, Validators.maxLength(100)]],
     price: [null, [Validators.required, Validators.min(0)]],
-    description: [null, [Validators.required, Validators.maxLength(500)]],
+    description: [null, [Validators.required, Validators.maxLength(1000)]],
     imageUrl: [null, [Validators.required]],
   });
 
   submit() {
+
+    console.log("in");
+
     if (this.productForm.invalid) {
       return;
     }

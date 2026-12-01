@@ -5,14 +5,16 @@ import { FormSignalError } from '../../components/form-signal-error/form-signal-
 import { UserService } from '../../services/user.service';
 import { firstValueFrom } from 'rxjs';
 import { FormsModule } from '@angular/forms';
+import { Router, RouterLink } from '@angular/router';
 
 @Component({
-  imports: [FormField, FormSignalError, FormsModule],
+  imports: [FormField, FormSignalError, FormsModule, RouterLink],
   styleUrl: './register.page.scss',
   templateUrl: './register.page.html',
 })
 export class RegisterPage {
   private readonly _userService = inject(UserService);
+  private readonly _router = inject(Router);
 
   readonly registerModel = signal<RegisterModel>({
     email: '',
@@ -28,7 +30,7 @@ export class RegisterPage {
     submit(this.registerForm, async () => {
       try {
         await firstValueFrom(this._userService.register(this.registerModel()));
-
+        this._router.navigate(['/login']);
         return undefined;
       } catch {
         return [
