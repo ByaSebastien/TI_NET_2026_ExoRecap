@@ -3,10 +3,12 @@ import { HttpClient } from '@angular/common/http';
 import { LoginModel, RegisterModel, UserTokenDto } from '../models/user.model';
 import { environment } from '../../environments/environment';
 import { tap } from 'rxjs';
+import { Router } from '@angular/router';
 
 @Service()
 export class UserService {
   private readonly _http = inject(HttpClient);
+  private readonly _router = inject(Router);
 
   currentUser: WritableSignal<UserTokenDto | undefined>;
 
@@ -32,5 +34,6 @@ export class UserService {
   logout() {
     this.currentUser.set(undefined);
     localStorage.removeItem("currentUser");
+    this._router.navigate(['/login']);
   }
 }

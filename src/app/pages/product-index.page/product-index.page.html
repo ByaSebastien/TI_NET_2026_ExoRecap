@@ -1,15 +1,19 @@
 <h2>Product Index</h2>
-<button routerLink="/product/create">Create new</button>
+@if (currentUser()) {
+  <button routerLink="/product/create">Create new</button>
+}
 <div class="content">
   @for (p of products(); track p.id) {
     <div class="row">
       <img [src]="p.imageUrl" alt="image">
-      <h3>{{p.name}}</h3>
-      <p>{{p.price | money}}</p>
+      <h3>{{ p.name }}</h3>
+      <p>{{ p.price | money }}</p>
       <div class="actions">
         <button [routerLink]="'/product/' + p.id">Details</button>
-        <button>Update</button>
-        <button>Delete</button>
+        @if (currentUser()) {
+          <button>Update</button>
+          <button>Delete</button>
+        }
       </div>
     </div>
   }

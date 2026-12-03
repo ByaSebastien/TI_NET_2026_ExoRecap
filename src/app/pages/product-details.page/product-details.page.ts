@@ -9,6 +9,7 @@ import {
 import { ProductService } from '../../services/product.service';
 import { ProductDto } from '../../models/product.model';
 import { RouterLink } from '@angular/router';
+import { UserService } from '../../services/user.service';
 
 @Component({
   imports: [RouterLink],
@@ -17,6 +18,9 @@ import { RouterLink } from '@angular/router';
 })
 export class ProductDetailsPage implements OnInit {
   private readonly _productService = inject(ProductService);
+  private readonly _userService = inject(UserService);
+
+  currentUser = this._userService.currentUser;
 
   id = input.required<number>();
 

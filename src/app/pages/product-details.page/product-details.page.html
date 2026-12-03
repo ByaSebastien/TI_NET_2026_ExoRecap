@@ -6,6 +6,8 @@
 </div>
 <div class="buttons">
   <button routerLink="/">Back to liste</button>
-  <button>Update</button>
-  <button>Delete</button>
+  @if (currentUser()) {
+    <button>Update</button>
+    <button>Delete</button>
+  }
 </div>
